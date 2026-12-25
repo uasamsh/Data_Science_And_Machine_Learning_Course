@@ -10,5 +10,5 @@ This repository contains my hands-on Python projects and practice work for data 
 5. **Streamlit Interactive Dashboards:** Building web-based charts and live data apps with Streamlit.
 
 ## Tools & Libraries
-* **Languages & Libraries:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-Learn, BeautifulSoup, Streamlit
+* **Languages & Libraries:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-Learn, Scipy, BeautifulSoup, Streamlit
 * **Environment:** VS Code, Jupyter Notebook, GitHub
